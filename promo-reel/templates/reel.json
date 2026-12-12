@@ -1,0 +1,16 @@
+{
+  "name": "myproduct",
+  "title": "My Product",
+  "scenes": "scenes.js",
+  "fonts": [
+    {"family": "Display", "file": "fonts/Display.ttf"},
+    {"family": "UI", "file": "fonts/UI.ttf"}
+  ],
+  "images": {},
+  "page": {"bg": "#EEF0F5", "ink": "#14213D", "muted": "#5B6478", "accent": "#14213D",
+           "bg_dark": "#0B1426", "ink_dark": "#F4F1EA", "muted_dark": "#9AA3B5", "accent_dark": "#FCA311"},
+  "outputs": [
+    {"id": "landscape-15", "width": 1920, "height": 1080, "cut": "15", "score": "score-15.json"},
+    {"id": "vertical-15",  "width": 1080, "height": 1920, "cut": "15", "score": "score-15.json"}
+  ]
+}

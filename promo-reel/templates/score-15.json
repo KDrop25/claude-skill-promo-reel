@@ -1,0 +1,18 @@
+{
+  "length": 15,
+  "bpm": 128,
+  "seed": 3,
+  "mood": "bright",
+  "progressions": {"A": ["Am", "F", "C", "G"]},
+  "sections": [
+    {"bars": 1, "type": "intro", "prog": "A"},
+    {"bars": 6, "type": "groove", "prog": "A"},
+    {"bars": 1, "type": "outro", "prog": "A"}
+  ],
+  "cuts": [4, 9],
+  "sfx": [
+    {"t": 0.15, "type": "blip", "freq": 1318, "dur": 0.2},
+    {"t": 5.0, "type": "arp", "count": 3, "every": 0.25, "freq": 880, "step": 4},
+    {"t": 10.0, "type": "chime"}
+  ]
+}

@@ -1,0 +1,62 @@
+{
+ "name": "ordrly",
+ "title": "Ordrly",
+ "scenes": "scenes.js",
+ "fonts": [
+  {
+   "family": "Fraunces",
+   "file": "fonts/Fraunces.ttf"
+  },
+  {
+   "family": "JetBrains Mono",
+   "file": "fonts/JetBrainsMono.ttf"
+  },
+  {
+   "family": "Bricolage Grotesque",
+   "file": "fonts/BricolageGrotesque.ttf"
+  }
+ ],
+ "images": {},
+ "page": {
+  "bg": "#F6EEE2",
+  "ink": "#2B1A12",
+  "muted": "#6B5747",
+  "accent": "#E8412C",
+  "bg_dark": "#1E120C",
+  "ink_dark": "#FFF8EC",
+  "muted_dark": "#C9B8A6",
+  "accent_dark": "#F5B700"
+ },
+ "outputs": [
+  {
+   "id": "landscape-60",
+   "width": 1920,
+   "height": 1080,
+   "cut": "60",
+   "score": "score-60.json"
+  },
+  {
+   "id": "landscape-30",
+   "width": 1920,
+   "height": 1080,
+   "cut": "30",
+   "score": "score-30.json"
+  },
+  {
+   "id": "vertical-60",
+   "width": 1080,
+   "height": 1920,
+   "cut": "60",
+   "score": "score-60.json",
+   "scenes": "scenes-vertical.js"
+  },
+  {
+   "id": "vertical-30",
+   "width": 1080,
+   "height": 1920,
+   "cut": "30",
+   "score": "score-30.json",
+   "scenes": "scenes-vertical.js"
+  }
+ ]
+}

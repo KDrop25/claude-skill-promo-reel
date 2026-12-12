@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>{{TITLE}}</title>
+<style>
+{{FONTFACES}}
+:root{
+  --page:{{PAGE_BG}}; --ink:{{PAGE_INK}}; --muted:{{PAGE_MUTED}}; --accent:{{PAGE_ACCENT}};
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){--page:{{PAGE_BG_DARK}};--ink:{{PAGE_INK_DARK}};--muted:{{PAGE_MUTED_DARK}};--accent:{{PAGE_ACCENT_DARK}}}
+}
+:root[data-theme="dark"]{--page:{{PAGE_BG_DARK}};--ink:{{PAGE_INK_DARK}};--muted:{{PAGE_MUTED_DARK}};--accent:{{PAGE_ACCENT_DARK}}}
+*,*::before,*::after{box-sizing:inherit}
+html,body{height:100%;margin:0}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--page);color:var(--ink);font-family:{{UI_FONT}};
+  display:flex;align-items:center;justify-content:center;padding:clamp(12px,3vw,40px)}
+.stage{width:min(100%, calc((100vh - 140px) * {{AR_W}} / {{AR_H}}));max-width:{{STAGE_MAX}}px}
+.frame{position:relative;width:100%;aspect-ratio:{{AR_W}}/{{AR_H}};border-radius:clamp(8px,1.4vw,22px);overflow:hidden;
+  box-shadow:0 30px 80px -30px rgba(0,0,0,.35)}
+canvas{display:block;width:100%;height:100%;cursor:pointer}
+.bar{display:flex;align-items:center;gap:12px;margin-top:18px}
+button{font:inherit;font-size:14px;font-weight:600;border:0;border-radius:999px;background:var(--accent);color:#fff;
+  width:46px;height:46px;display:grid;place-items:center;cursor:pointer;flex:none}
+button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+button svg{width:18px;height:18px;fill:currentColor}
+input[type=range]{flex:1;accent-color:var(--accent);height:24px;min-width:0}
+.time{font-size:13px;color:var(--muted);font-variant-numeric:tabular-nums;min-width:86px;text-align:right}
+body.render{padding:0;background:#000}
+body.render .bar{display:none}
+body.render .stage{width:{{W}}px;max-width:none}
+body.render .frame{border-radius:0;box-shadow:none}
+</style>
+</head>
+<body>
+<main class="stage">
+  <div class="frame"><canvas id="c" aria-label="{{ARIA}}" role="img"></canvas></div>
+  <div class="bar">
+    <button id="pp" aria-label="Pause"><svg viewBox="0 0 20 20" id="ico"></svg></button>
+    {{SOUND_BUTTON}}
+    <input id="scrub" type="range" min="0" max="1000" value="0" step="1" aria-label="Scrub timeline">
+    <span class="time" id="tc">0.0s</span>
+  </div>
+</main>
+{{AUDIO_TAG}}
+<script>
+(() => {
+{{SCRIPT}}
+})();
+</script>
+</body>
+</html>

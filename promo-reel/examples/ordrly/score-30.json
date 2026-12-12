@@ -1,0 +1,318 @@
+{
+ "length": 30,
+ "bpm": 128,
+ "seed": 11,
+ "mood": "bright",
+ "progressions": {
+  "A": [
+   "D",
+   "A",
+   "Bm",
+   "G"
+  ],
+  "B": [
+   "G",
+   "A",
+   "F#m",
+   "Bm"
+  ]
+ },
+ "sections": [
+  {
+   "bars": 2,
+   "type": "intro",
+   "prog": "A"
+  },
+  {
+   "bars": 5,
+   "type": "groove",
+   "prog": "A"
+  },
+  {
+   "bars": 4,
+   "type": "groove",
+   "prog": "B",
+   "busy": true
+  },
+  {
+   "bars": 1,
+   "type": "break",
+   "prog": "A",
+   "riser": true
+  },
+  {
+   "bars": 3,
+   "type": "groove",
+   "prog": "A",
+   "melody": [
+    74,
+    76,
+    78,
+    76,
+    74,
+    73,
+    71,
+    73
+   ]
+  },
+  {
+   "bars": 1,
+   "type": "outro",
+   "prog": "A"
+  }
+ ],
+ "cuts": [
+  6.33,
+  10.616,
+  14.902,
+  18.473,
+  22.045,
+  25.616
+ ],
+ "sfx": [
+  {
+   "t": 0.5,
+   "type": "blip",
+   "freq": 500,
+   "dur": 0.05,
+   "pan": -0.5,
+   "gain": 0.1
+  },
+  {
+   "t": 0.657,
+   "type": "blip",
+   "freq": 667,
+   "dur": 0.05,
+   "pan": 0.0,
+   "gain": 0.1
+  },
+  {
+   "t": 0.814,
+   "type": "blip",
+   "freq": 891,
+   "dur": 0.05,
+   "pan": 0.5,
+   "gain": 0.1
+  },
+  {
+   "t": 0.971,
+   "type": "blip",
+   "freq": 595,
+   "dur": 0.05,
+   "pan": -0.5,
+   "gain": 0.1
+  },
+  {
+   "t": 1.129,
+   "type": "blip",
+   "freq": 794,
+   "dur": 0.05,
+   "pan": 0.0,
+   "gain": 0.1
+  },
+  {
+   "t": 1.286,
+   "type": "blip",
+   "freq": 530,
+   "dur": 0.05,
+   "pan": 0.5,
+   "gain": 0.1
+  },
+  {
+   "t": 1.443,
+   "type": "blip",
+   "freq": 707,
+   "dur": 0.05,
+   "pan": -0.5,
+   "gain": 0.1
+  },
+  {
+   "t": 1.6,
+   "type": "blip",
+   "freq": 944,
+   "dur": 0.05,
+   "pan": 0.0,
+   "gain": 0.1
+  },
+  {
+   "type": "whoosh",
+   "dur": 0.8,
+   "f0": 6000,
+   "f1": 300,
+   "gain": 0.22,
+   "t": 2.429
+  },
+  {
+   "type": "boom",
+   "gain": 0.45,
+   "t": 2.964
+  },
+  {
+   "type": "blip",
+   "freq": 1568,
+   "dur": 0.4,
+   "gain": 0.12,
+   "t": 3.605
+  },
+  {
+   "type": "ticks",
+   "count": 3,
+   "every": 0.103,
+   "gain": 0.35,
+   "t": 4.743
+  },
+  {
+   "type": "arp",
+   "count": 6,
+   "every": 0.214,
+   "freq": 880,
+   "step": 2,
+   "gain": 0.1,
+   "t": 7.187
+  },
+  {
+   "type": "tick",
+   "t": 8.687
+  },
+  {
+   "type": "tick",
+   "t": 8.901
+  },
+  {
+   "type": "tick",
+   "t": 9.116
+  },
+  {
+   "type": "register",
+   "t": 9.33
+  },
+  {
+   "type": "printer",
+   "dur": 1.8,
+   "t": 11.187
+  },
+  {
+   "type": "whoosh",
+   "dur": 0.35,
+   "f0": 800,
+   "f1": 4000,
+   "gain": 0.1,
+   "t": 12.973
+  },
+  {
+   "type": "tick",
+   "t": 13.402
+  },
+  {
+   "type": "whoosh",
+   "dur": 0.35,
+   "f0": 800,
+   "f1": 4000,
+   "gain": 0.1,
+   "t": 13.687
+  },
+  {
+   "type": "tick",
+   "t": 14.116
+  },
+  {
+   "type": "beep",
+   "t": 16.259
+  },
+  {
+   "type": "blip",
+   "freq": 1046,
+   "dur": 0.05,
+   "t": 16.759
+  },
+  {
+   "type": "blip",
+   "freq": 1046,
+   "dur": 0.05,
+   "t": 16.973
+  },
+  {
+   "type": "blip",
+   "freq": 1046,
+   "dur": 0.05,
+   "t": 17.188
+  },
+  {
+   "type": "blip",
+   "freq": 1318,
+   "dur": 0.08,
+   "gain": 0.14,
+   "t": 17.438
+  },
+  {
+   "type": "blip",
+   "freq": 1760,
+   "dur": 0.12,
+   "t": 17.509
+  },
+  {
+   "type": "error",
+   "t": 19.187
+  },
+  {
+   "type": "tick",
+   "t": 19.544
+  },
+  {
+   "type": "tick",
+   "t": 19.866
+  },
+  {
+   "type": "tick",
+   "t": 20.187
+  },
+  {
+   "type": "blip",
+   "freq": 1046,
+   "dur": 0.08,
+   "gain": 0.13,
+   "t": 20.616
+  },
+  {
+   "type": "whoosh",
+   "dur": 0.3,
+   "f0": 1000,
+   "f1": 6000,
+   "gain": 0.08,
+   "t": 20.759
+  },
+  {
+   "type": "chime",
+   "t": 21.33
+  },
+  {
+   "type": "ticks",
+   "count": 30,
+   "every": 0.041,
+   "t": 22.259
+  },
+  {
+   "type": "arp",
+   "count": 7,
+   "every": 0.086,
+   "freq": 587,
+   "step": 2,
+   "t": 22.474
+  },
+  {
+   "type": "arp",
+   "count": 4,
+   "every": 0.107,
+   "freq": 1318,
+   "step": 0,
+   "t": 23.902
+  },
+  {
+   "type": "blip",
+   "freq": 1568,
+   "dur": 0.5,
+   "gain": 0.1,
+   "t": 25.716
+  }
+ ]
+}

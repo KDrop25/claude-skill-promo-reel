@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.bak*
+.venv-voice/
+models/
+voice-tests/
+dist/
+reel/

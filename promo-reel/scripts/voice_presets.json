@@ -1,0 +1,19 @@
+{
+  "_comment": "Voice presets for voice.py. Hindi/Hinglish use Indic Parler-TTS and take a plain-text description. English uses Kokoro-82M and takes a Kokoro voice name. Edit freely; no code change needed.",
+  "hi": {
+    "default": "female",
+    "presets": {
+      "female": "priya",
+      "male": "rahul"
+    }
+  },
+  "en": {
+    "default": "af_heart",
+    "presets": {
+      "female": "af_heart",
+      "male": "am_michael",
+      "british-female": "bf_emma",
+      "british-male": "bm_george"
+    }
+  }
+}
